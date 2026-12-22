@@ -1,6 +1,6 @@
 # AI-DA — навыки для AI-SDLC
 
-В этой ветке 29 навыков для работы над проектом от обсуждения идеи до приёмки. В [каталоге](docs/skills.md) описаны 28 базовых навыков. Отдельно в ветке добавлен [навигатор ai-da-sdlc](skills/ai-da-sdlc/SKILL.md).
+[Каталог](docs/skills.md) объединяет 29 навыков для работы над проектом от обсуждения идеи до приёмки. В набор входит [навигатор ai-da-sdlc](skills/ai-da-sdlc/SKILL.md).
 
 - [Профиль проекта](docs/project-workflow-template.md)
 - [Происхождение и лицензии](docs/provenance.md)
@@ -25,14 +25,10 @@ $ai-da-sdlc По задаче DA-42 есть изменения. Что пров
 
 ## Установка в OpenCode и Codex
 
-В опубликованной ветке `feature/ai-da-sdlc` навигатор пока отсутствует в `sources.lock.json`. Из-за расхождения с папкой `skills/` команда `make check` в этой ветке сообщит об ошибке. Для пилота установи базовый набор из `main` и добавь навигатор отдельно.
-
-### Базовые навыки
-
-Нужны Git, Python 3.12+, Make и Linux или WSL. Менеджер использует модуль Python `fcntl`. Выполняй команды в той среде, где работает агент.
+Нужны Git, Python 3.12+ с модулем venv, GNU Make и Linux или WSL. Менеджер использует модуль Python `fcntl`. Выполняй команды в той среде, где работает агент.
 
 ```sh
-git clone --branch main "https://azure.da.lan/Internal%20Projects%20Datagile/AI-DA/_git/AI-DA" AI-DA
+git clone --branch feature/ai-da-sdlc "https://azure.da.lan/Internal%20Projects%20Datagile/AI-DA/_git/AI-DA" AI-DA
 cd AI-DA
 make setup
 make check
@@ -40,19 +36,9 @@ make diff
 make install
 ```
 
-### Навигатор из ветки
+Команда `make install` без параметра `SKILL` устанавливает все 29 навыков в `~/.agents/skills`, включая навигатор. Если ты уже скопировал его вручную, проверь вывод `make diff`. Совпадающую копию менеджер возьмёт под управление, а при расхождении остановится и сохранит локальные правки.
 
-Если базовый набор уже установлен, начни здесь. Из корня клона AI-DA выполни команды в Bash. Они извлекают только папку навигатора без переключения текущей ветки. Существующая копия останется нетронутой.
-
-```sh
-git fetch origin feature/ai-da-sdlc &&
-target="$HOME/.agents/skills" &&
-mkdir -p "$target" &&
-mkdir "$target/ai-da-sdlc" &&
-git archive FETCH_HEAD:skills/ai-da-sdlc | tar -x -C "$target/ai-da-sdlc"
-```
-
-Если каталог уже существует, сравни его с исходниками перед обновлением. При отдельном `TARGET` укажи тот же путь в `target`. Открой новую сессию агента и проверь вызов из раздела «С чего начать». Для локального запуска доступ к AI Gateway & Registry не требуется.
+Для другого каталога указывай одинаковый `TARGET` при сравнении, установке и откате. После установки открой новую сессию агента из корня рабочего проекта и попробуй пример из раздела «С чего начать». Доступ к AI Gateway & Registry не требуется.
 
 ## Подключение существующего проекта
 
@@ -69,6 +55,7 @@ git archive FETCH_HEAD:skills/ai-da-sdlc | tar -x -C "$target/ai-da-sdlc"
 
 | Навык | Когда применять | Пример для OpenCode |
 | --- | --- | --- |
+| [ai-da-sdlc](skills/ai-da-sdlc/SKILL.md) | Когда нужно определить следующий шаг | `@ai-da-sdlc` По задаче DA-42 есть изменения. Что проверить перед отправкой? |
 | [setup-workspace](skills/setup-workspace/SKILL.md) | При подключении специалиста к проекту | `@setup-workspace` Проверь оснастку для моей роли разработчика. |
 | [grill-me](skills/grill-me/SKILL.md) | Когда цель или границы ещё требуют уточнения | `@grill-me` Изучи сценарий и задай вопросы по цели и критериям. |
 | [to-spec](skills/to-spec/SKILL.md) | После обсуждения требований, чтобы сохранить Vision | `@to-spec` По итогам обсуждения собери локальный черновик спецификации. |
@@ -98,9 +85,9 @@ git archive FETCH_HEAD:skills/ai-da-sdlc | tar -x -C "$target/ai-da-sdlc"
 | [github-ai-trending-pdf](skills/github-ai-trending-pdf/SKILL.md) | Для обзора AI-проектов из GitHub Trending | `@github-ai-trending-pdf` Собери PDF с недельной и месячной подборками. |
 | [workshop-thesis-factcheck](skills/workshop-thesis-factcheck/SKILL.md) | Для проверки фактов перед выступлением или обучением | `@workshop-thesis-factcheck` Проверь утверждения из этого текста и приведи источники. |
 
-## Обновление и проверка базового набора
+## Обновление и проверка набора
 
-Выполняй команды в клоне на ветке `main`. Отдельно извлечённый навигатор не входит в обновление и откат менеджера.
+Выполняй команды в клоне AI-DA на ветке `feature/ai-da-sdlc` после первоначальной настройки окружения.
 
 ```sh
 git pull --ff-only

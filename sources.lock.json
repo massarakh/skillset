@@ -30,6 +30,10 @@
     }
   },
   "skills": {
+    "ai-da-sdlc": {
+      "origin": "local",
+      "dependencies": []
+    },
     "analyze-via-sonar": {
       "origin": "local",
       "imported_from": "~/.agents/skills/analyze-via-sonar",
