@@ -1,0 +1,6 @@
+interface:
+  display_name: "AI-DA SDLC"
+  short_description: "Выбрать следующий шаг от идеи до приёмки"
+  default_prompt: "$ai-da-sdlc Определи текущий этап и предложи следующий шаг."
+policy:
+  allow_implicit_invocation: false
