@@ -1,6 +1,6 @@
 interface:
   display_name: "minto-explain"
-  short_description: "Краткие объяснения по Минто: SCQA и caveman"
+  short_description: "Кратко объяснить проблему, решение и его последствия"
   default_prompt: "Используй $minto-explain, чтобы кратко объяснить тему через SCQA."
 
 policy:

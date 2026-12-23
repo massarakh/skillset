@@ -1,9 +1,6 @@
 ---
 name: writing-for-agents
-description: >-
-  Писать и улучшать инструкции для агентов: скиллы, AGENTS.md, CLAUDE.md и
-  связанные справочники. Использовать при работе с такими инструкциями;
-  убирать дублирование без потери действующих требований.
+description: "Помогает написать или улучшить инструкции для ИИ-агентов, включая навыки, файлы AGENTS.md и CLAUDE.md и связанные справочники. Убирает повторы и сохраняет действующие требования."
 ---
 
 Reference for writing any document an agent consumes: a skill, an `AGENTS.md` / `CLAUDE.md`, a doc reached by a pointer. The packaging differs; the writing does not: the same levers make each one predictable, since the agent takes the same _process_ every run rather than producing the same output.

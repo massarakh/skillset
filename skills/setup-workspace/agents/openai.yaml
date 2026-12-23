@@ -1,4 +1,4 @@
 interface:
   display_name: "Подключение к проекту"
-  short_description: "Проверить оснастку для работы в проекте"
+  short_description: "Подготовить рабочее место для проекта"
   default_prompt: "Используй $setup-workspace, чтобы проверить мою оснастку в текущем проекте для моей роли."
