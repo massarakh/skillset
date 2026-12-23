@@ -1,6 +1,6 @@
 ---
 name: jira-repo-excel-matrix
-description: "Build an Excel matrix that maps Jira tasks to Git repositories using commit evidence. Use when the user provides a Jira roster or issue list and asks which tasks changed which repositories, especially for a release branch or commit range."
+description: "Составляет таблицу Excel, которая связывает задачи Jira с репозиториями Git по коммитам. Используй, когда по списку задач нужно определить, какие репозитории затронуты, например в релизной ветке или заданном диапазоне коммитов."
 ---
 
 # Jira Repo Excel Matrix

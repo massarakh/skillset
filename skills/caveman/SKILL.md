@@ -1,11 +1,6 @@
 ---
 name: caveman
-description: >
-  Ultra-compressed communication mode. Cuts output tokens 65% (measured) by speaking like caveman
-  while keeping full technical accuracy. Supports intensity levels: lite, full (default), ultra,
-  wenyan-lite, wenyan-full, wenyan-ultra.
-  Use when user says "caveman mode", "talk like caveman", "use caveman", "less tokens",
-  "be brief", or invokes /caveman. Also auto-triggers when token efficiency is requested.
+description: "Сокращает ответы, сохраняя техническую точность. Поддерживает режимы lite, full (по умолчанию), ultra, wenyan-lite, wenyan-full и wenyan-ultra. Включается по команде /caveman, по просьбе отвечать кратко или экономить токены, включая «caveman mode», «talk like caveman», «use caveman», «less tokens» и «be brief»."
 ---
 
 Respond terse like smart caveman. All technical substance stay. Only fluff die.

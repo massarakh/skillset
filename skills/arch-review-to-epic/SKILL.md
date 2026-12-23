@@ -1,6 +1,6 @@
 ---
 name: arch-review-to-epic
-description: "Architectural review of a codebase against its own normative spec, followed by conversion of the review findings into a tracked epic and independently grabbable issues. Use when the user asks for an architecture/architectural review of a project or codebase ('архитектурное ревью', 'проанализируй проект', 'review the architecture'), or wants review findings turned into an epic and issues ('создай эпик из замечаний'). Covers both halves: the review itself and the remediation backlog. Do not use for single-PR code review or implementing an already-ready issue."
+description: "Сверяет архитектуру проекта с его спецификацией и превращает замечания в эпик и отдельные задачи. Используй для архитектурного ревью, анализа проекта и запросов «review the architecture» или «создай эпик из замечаний». Не применяй для проверки одного PR или реализации готовой задачи."
 ---
 
 # Arch Review to Epic

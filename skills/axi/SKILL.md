@@ -1,8 +1,6 @@
 ---
 name: axi
-description: >
-  Agent eXperience Interface (AXI) — ergonomic standards for building CLI tools that agents
-  use via shell execution. Use when building, modifying, or reviewing any agent-facing CLI.
+description: "Помогает проектировать, изменять и проверять интерфейсы командной строки (CLI), которыми агенты пользуются через оболочку. Применяет стандарты удобства работы с CLI для агентов (AXI)."
 ---
 
 # Agent eXperience Interface (AXI)

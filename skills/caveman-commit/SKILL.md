@@ -1,10 +1,6 @@
 ---
 name: caveman-commit
-description: >
-  Ultra-compressed commit message generator. Cuts noise from commit messages while preserving
-  intent and reasoning. Conventional Commits format. Subject ≤50 chars, body only when "why"
-  isn't obvious. Use when user says "write a commit", "commit message", "generate commit",
-  "/commit", or invokes /caveman-commit. Auto-triggers when staging changes.
+description: "Готовит краткое сообщение коммита по правилам Conventional Commits. Заголовок до 50 символов, пояснение только при неочевидной причине изменения. Используй по командам /commit и /caveman-commit или запросам «write a commit», «commit message», «generate commit». Включается автоматически при добавлении изменений в индекс Git."
 ---
 
 Write commit messages terse and exact. Conventional Commits format. No fluff. Why over what.

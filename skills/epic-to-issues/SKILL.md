@@ -1,6 +1,6 @@
 ---
 name: epic-to-issues
-description: "Turn oversized plans, specs, or issues into linked epics and independently grabbable implementation issues using mind-map discovery, tracer-bullet slicing, dependency graphs, estimates, and approval before publication. Use when work needs decomposition, epic creation, issue splitting, effort estimation, or restructuring of a Markdown backlog. Do not use merely to implement an already-ready issue."
+description: "Разбивает крупные планы, спецификации и задачи на связанные эпики и небольшие задачи, которые можно брать в работу отдельно. Строит карту замысла, выделяет сквозные части реализации, определяет зависимости и оценивает трудозатраты. Перед публикацией запрашивает согласование. Используй также для упорядочения бэклога в Markdown. Не применяй для реализации уже подготовленной задачи."
 ---
 
 # Epic to Issues

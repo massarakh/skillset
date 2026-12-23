@@ -1,11 +1,6 @@
 ---
 name: cavecrew
-description: >-
-  Choose and brief subagents for code investigation, bounded 1-2 file edits,
-  and focused review with compact, evidence-bearing results. Includes portable
-  investigator, builder and reviewer role instructions for the host's available
-  delegation tools. Use for "delegate to subagent", "use cavecrew",
-  "spawn investigator/builder/reviewer", "save context", or "compressed agent output".
+description: "Подбирает подагентов для исследования кода, правок в одном или двух файлах и точечного ревью. Даёт каждому инструкции по роли и запрашивает краткий отчёт с подтверждениями. Используй для делегирования и экономии контекста, в том числе по запросам «delegate to subagent», «use cavecrew», «spawn investigator/builder/reviewer», «save context» и «compressed agent output»."
 ---
 
 # Cavecrew

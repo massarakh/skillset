@@ -1,4 +1,4 @@
 interface:
   display_name: "Commit and Push"
-  short_description: "Commit and push without extra validation gates"
+  short_description: "Создать коммит и отправить изменения в Git"
   default_prompt: "Use $commit-push to commit and push the current task changes directly."

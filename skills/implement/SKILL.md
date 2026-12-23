@@ -1,6 +1,6 @@
 ---
 name: implement
-description: Route and implement one existing implementation-ready project issue by exact work-item ID or unique title. Use only when the user explicitly invokes implement for a tracked issue.
+description: "Находит и реализует одну подготовленную задачу проекта по точному идентификатору или уникальному названию. Используй только при явном вызове implement для зарегистрированной задачи."
 disable-model-invocation: true
 ---
 

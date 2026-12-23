@@ -1,6 +1,6 @@
 ---
 name: github-ai-trending-pdf
-description: Generate an updated PDF report of AI-related GitHub Trending projects by merging the exact weekly and monthly Trending pages, deduplicating repositories, translating short descriptions into Russian, and exporting a union table. Use when producing a repeatable weekly or monthly GitHub AI trend report, a fresh PDF artifact, or a current list of GitHub Trending AI, LLM, agent, MCP, voice, or AI-infrastructure projects.
+description: "Готовит сводный PDF-отчёт по ИИ-проектам из недельной и месячной подборок GitHub Trending. Объединяет списки, удаляет дубликаты и переводит краткие описания на русский язык. Используй для регулярных отчётов или поиска актуальных проектов по ИИ, языковым моделям, агентам, MCP, голосовым технологиям и инфраструктуре."
 ---
 
 # GitHub AI Trending PDF

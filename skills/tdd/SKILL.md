@@ -1,6 +1,6 @@
 ---
 name: tdd
-description: Behavior-first testing, regression TDD and independent test oracles. Use for explicit TDD/test-first requests, integration testing, or a repository's required testing workflow.
+description: "Помогает писать тесты на поведение, воспроизводить регрессии по циклу TDD и независимо определять ожидаемые результаты. Используй по явному запросу TDD или разработки через тесты, для интеграционного тестирования и при обязательном процессе тестирования в репозитории."
 ---
 
 # Behavior-first development and TDD

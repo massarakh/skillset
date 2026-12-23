@@ -1,10 +1,6 @@
 ---
 name: commit-push
-description: >-
-  Commit and push the current task changes directly, using caveman-commit for
-  the message. Use when the user asks to commit and push or invokes
-  /commit-push or $commit-push. Do not start no-mistakes, create a PR, or add
-  validation gates unless the user explicitly requests them.
+description: "Создаёт коммит с изменениями текущей задачи и отправляет его в удалённый репозиторий. Сообщение готовит через caveman-commit. Используй по просьбе сделать коммит и отправить изменения либо по команде /commit-push или $commit-push. Только по отдельному запросу запускай no-mistakes, создавай PR или добавляй проверки."
 ---
 
 # Direct commit and push

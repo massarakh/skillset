@@ -1,6 +1,6 @@
 ---
 name: "security-best-practices"
-description: "Perform language and framework specific security best-practice reviews and suggest improvements. Trigger only when the user explicitly requests security best practices guidance, a security review/report, or secure-by-default coding help. Trigger only for supported languages (python, javascript/typescript, go). Do not trigger for general code review, debugging, or non-security tasks."
+description: "Проверяет безопасность кода с учётом языка и фреймворка и предлагает улучшения. Используй только для Python, JavaScript, TypeScript и Go по явному запросу рекомендаций по безопасности, проверки, отчёта или помощи с безопасными настройками по умолчанию. Не запускай при обычном ревью кода, отладке и других задачах вне безопасности."
 ---
 
 # Security Best Practices
